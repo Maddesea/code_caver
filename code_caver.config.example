@@ -1,0 +1,16 @@
+{
+  "_comment": "Code Caver Configuration File - Example",
+  "_comment2": "Rename this file to 'code_caver.config' to use it",
+
+  "min_size": 100,
+  "alignment": 16,
+  "protection_flags": [32, 64],
+
+  "_comment_protection": "Protection flags: 0x10=PAGE_EXECUTE, 0x20=PAGE_EXECUTE_READ, 0x40=PAGE_EXECUTE_READWRITE, 0x80=PAGE_EXECUTE_WRITECOPY",
+
+  "exclude_ranges": [],
+  "include_only_ranges": [],
+
+  "_comment_ranges": "Example ranges format: [[4096, 8192], [16384, 20480]]",
+  "_comment_ranges2": "Ranges are in decimal. Convert hex with int('0x1000', 16)"
+}
